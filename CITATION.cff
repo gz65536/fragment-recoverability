@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you cite this manuscript, use the metadata below."
+title: "Reconstruction from Partial Evidence"
+authors:
+  - family-names: Gao
+    given-names: Zhen
+version: 0.4.1
+date-released: 2026-12-18
+type: article
+keywords:
+  - "shredded document reconstruction"
+  - "synthetic jigsaw puzzles"
+  - "edge matching"
+  - "partial observability"
+  - "identifiability"
+  - "finite-budget recovery"
+  - "workflow provenance"
+  - "multi-agent audit"
+  - "P2P Intelligence"
+  - "adaptive teaching protocol"
+  - "ATP-Teach"
+  - "model capability recovery"

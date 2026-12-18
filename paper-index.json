@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "title": "Reconstruction from Partial Evidence",
+  "authors": [
+    {
+      "given_names": "Zhen",
+      "family_names": "Gao"
+    }
+  ],
+  "version": "0.4.1",
+  "date": "2026-12-18",
+  "language": "en",
+  "type": "preprint",
+  "abstract": "A controlled study separates fragmented-evidence reconstruction cost from identifiability and proposes an audit and authorized recovery framework. Only the synthetic 80-case CPU pilot was run; the network, teaching and model-recovery designs are unexecuted.",
+  "canonical_manuscript": "paper.md",
+  "manuscript_sha256": "6239b4cd07aba35c1fea026b3d016a8ef5ae32290d1d411bb65af2ae80b69e44",
+  "keywords": [
+    "shredded document reconstruction",
+    "synthetic jigsaw puzzles",
+    "edge matching",
+    "partial observability",
+    "identifiability",
+    "finite-budget recovery",
+    "workflow provenance",
+    "multi-agent audit",
+    "P2P Intelligence",
+    "adaptive teaching protocol",
+    "ATP-Teach",
+    "model capability recovery"
+  ],
+  "external_review": false,
+  "archival_doi": null,
+  "claims": [
+    {
+      "id": "E01",
+      "status": "measured",
+      "summary": "One paired synthetic CPU pilot; 80 puzzles. The index cut edge-pair comparisons by 67.16% and verifier slot visits by 36.51%. The two candidate tables and placement-attempt counts matched in every pair.",
+      "anchor": "paper.md#e01-pilot",
+      "limitation": "Not a real-document study or an estimate of production throughput."
+    },
+    {
+      "id": "E02",
+      "status": "measured",
+      "summary": "Both methods returned 56 planted originals and 14 other compatible arrangements; 10 hit the placement limit. Across all 80 attempts the index took 775.392 ms versus 750.818 ms for the scan.",
+      "anchor": "paper.md#e02-timing",
+      "limitation": "No aggregate speedup and no measured recovery advantage. Ten budget stops are unresolved, not proven impossible."
+    },
+    {
+      "id": "T01",
+      "status": "theoretical",
+      "summary": "For the specified finite static-history model, a valid deadline policy must leave only histories with a common target label at each reachable terminal leaf.",
+      "anchor": "paper.md#t01-guarantee",
+      "limitation": "Not a guarantee for asynchronous, noisy or real networks."
+    },
+    {
+      "id": "T02",
+      "status": "theoretical",
+      "summary": "The square-grid puzzle embeds into a fragment constraint graph by a bijection between legal placements and compatible assignments. General graph structure can be richer.",
+      "anchor": "paper.md#t02-grid",
+      "limitation": "The mapping does not preserve runtime or imply that more evidence is recoverable."
+    },
+    {
+      "id": "P01",
+      "status": "proposed",
+      "summary": "ATP-Teach specifies portable, authorized teaching records and held-out offline tests for capability recovery.",
+      "anchor": "paper.md#p01-atp",
+      "limitation": "No model training, provider call or deployment was run."
+    },
+    {
+      "id": "P02",
+      "status": "proposed",
+      "summary": "P2P Intelligence separates artifact stewardship, opt-in compute, restart authorization, and independent verification.",
+      "anchor": "paper.md#p02-p2p",
+      "limitation": "Related public systems demonstrate components, not end-to-end recovery in this study."
+    }
+  ]
+}
